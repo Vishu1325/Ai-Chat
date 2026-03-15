@@ -1,0 +1,31 @@
+{
+  "name": "chatapp",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Express + Socket.IO chat app with a React (Vite) frontend and OpenAI-powered replies.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/index.js",
+    "start": "node scripts/start.js",
+    "serve": "node src/index.js",
+    "client:dev": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "client:preview": "npm --prefix client run preview"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "openai": "^6.27.0",
+    "socket.io": "^4.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: theme("fontFamily.sans");
+  background: radial-gradient(1200px 800px at 20% 10%, rgba(98, 183, 255, 0.25), transparent 60%),
+    radial-gradient(900px 700px at 85% 20%, rgba(74, 242, 200, 0.22), transparent 55%),
+    radial-gradient(900px 700px at 50% 90%, rgba(139, 123, 255, 0.20), transparent 55%),
+    linear-gradient(180deg, #F6F8FF 0%, #EEF2FF 60%, #DDE6FF 100%);
+}
+
+/* nicer selection */
+::selection {
+  background: rgba(98, 183, 255, 0.35);
+}
+
